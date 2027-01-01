@@ -2,6 +2,8 @@
 
 Can one mean-field posterior give intervals that are too narrow for a sum and too wide for a difference?
 
+**New here?** Open this clone in Codex and type **`setup`**. You’ll get an explanation in plain language, a technical research walkthrough, Docker checks and a guided experiment. For a terminal start run `python3 tools/setup.py` or follow the [step-by-step guide](SETUP.md).
+
 **003 · bayesian-inference · Exploratory pilot**
 
 Directional coverage · Gaussian location · 80,000 simulations

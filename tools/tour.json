@@ -1,0 +1,49 @@
+{
+  "title": "Hidden directions",
+  "slug": "geometry",
+  "compose": "anushka-003-geometry",
+  "port": 8773,
+  "cases": [
+    {
+      "name": "Add the two coordinates",
+      "controls": {},
+      "expect": {
+        "current.coverage": 0.47147876434,
+        "current.empirical": 0.4675,
+        "current.sd": 0.19133442764,
+        "current.mf_sd": 0.061527348913
+      }
+    },
+    {
+      "name": "Take their difference",
+      "controls": {
+        "direction": "contrast"
+      },
+      "expect": {
+        "current.coverage": 0.99304937274,
+        "current.empirical": 0.9935,
+        "current.sd": 0.044676705161,
+        "current.mf_sd": 0.061527348913
+      }
+    },
+    {
+      "name": "Independent coordinates",
+      "controls": {
+        "cell": "g2_0"
+      },
+      "expect": {
+        "current.coverage": 0.95
+      }
+    },
+    {
+      "name": "Inspect the 25-dimensional warning",
+      "controls": {
+        "cell": "g25_60"
+      },
+      "expect": {
+        "checks.nuts.passed": false,
+        "recheck.passed": true
+      }
+    }
+  ]
+}
